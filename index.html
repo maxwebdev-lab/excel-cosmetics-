@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Excel Cosmetics | Luxury Beauty</title>
+
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+}
+
+h1,h2,h3{
+    font-family:'Playfair Display',serif;
+}
+
+section{
+    padding:80px 8%;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 30px;
+    background:#d4af37;
+    color:black;
+    text-decoration:none;
+    font-weight:500;
+    border-radius:30px;
+    transition:0.3s ease;
+}
+
+.btn:hover{
+    background:white;
+    color:black;
+}
+
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+    url('hero.jpg') center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    margin-bottom:30px;
+    font-size:18px;
+    opacity:0.8;
+}
+
+.about{
+    text-align:center;
+    max-width:700px;
+    margin:auto;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    margin-top:40px;
+}
+
+.card{
+    background:#1a1a1a;
+    padding:20px;
+    border-radius:15px;
+    transition:0.3s;
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    margin:15px 0 10px;
+}
+
+.features{
+    text-align:center;
+}
+
+.features ul{
+    list-style:none;
+    margin-top:30px;
+}
+
+.features li{
+    margin:15px 0;
+    font-size:18px;
+}
+
+.cta{
+    text-align:center;
+    background:#1a1a1a;
+    border-radius:20px;
+}
+
+.footer{
+    text-align:center;
+    padding:20px;
+    background:black;
+    font-size:14px;
+    opacity:0.6;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:35px;
+    }
+}
+
+</style>
+  </head>
+  <body>
+
+	<!-- HERO SECTION -->
+	<section class="hero">
+	  <div>
+		<h1>Elevate Your Beauty Experience</h1>
+		<p>Luxury skincare and makeup crafted for timeless elegance.</p>
+		<a class="btn" href="https://wa.me/23408030699421?text=Hey!%20I%20need%20some%20extra%20information%20about%20your%20products." target="_blank">Shop Luxury Collection</a>
+	  </div>
+	</section>
+
+	<!-- ABOUT -->
+	<section class="about">
+	  <h2>About Excel Cosmetics</h2>
+	  <p style="margin-top:20px; opacity:0.8;">
+		At Excel Cosmetics, we believe beauty is power. Our curated collection blends luxury, quality, and authenticity to give you the confidence you deserve.
+	  </p>
+	</section>
+
+	<!-- COLLECTIONS -->
+	<section>
+	  <h2 style="text-align:center;">Featured Collections</h2>
+
+	  <div class="cards">
+
+		<div class="card">
+		  <img src="skincare.jpg" alt="">
+		  <h3>Skincare Essentials</h3>
+		  <a class="btn" href="https://wa.me/23408030699421?text=Hello,%20I%20want%20to%20order%20Skincare%20Essentials%20from%20Excel%20Cosmetics." target="_blank">Order on WhatsApp</a>
+		</div>
+
+		<div class="card">
+		  <img src="makeup.jpg" alt="">
+		  <h3>Signature Makeup</h3>
+		  <a class="btn" href="https://wa.me/23408030699421?text=Hello,%20I%20want%20to%20order%20Signature%20Makeup%20from%20Excel%20Cosmetics." target="_blank">Order on WhatsApp</a>
+		</div>
+
+		<div class="card">
+		  <img src="glowset.jpg" alt="">
+		  <h3>Luxury Glow Sets</h3>
+		  <a class="btn" href="https://wa.me/23408030699421?text=Hello,%20I%20want%20to%20order%20Luxury%20Glow%20Sets%20from%20Excel%20Cosmetics." target="_blank">Order on WhatsApp</a>
+		</div>
+
+	  </div>
+	</section>
+
+	<!-- WHY CHOOSE US -->
+	<section class="features">
+	  <h2>Why Choose Excel Cosmetics</h2>
+
+	  <ul>
+		<li>✔ 100% Authentic Products</li>
+		<li>✔ Premium Imported Brands</li>
+		<li>✔ Fast & Secure Delivery</li>
+		<li>✔ Personalized Customer Support</li>
+	  </ul>
+	</section>
+
+	<!-- FINAL CTA -->
+	<section class="cta">
+	  <h2>Ready To Glow Like Never Before?</h2>
+	  <br>
+	  <a class="btn" href="https://wa.me/23408030699421?text=Hey!%20I%20need%20some%20extra%20information%20about%20your%20products." target="_blank">Chat With Us on WhatsApp</a>
+	</section>
+
+	<!-- FOOTER -->
+	<div class="footer">
+	  © 2026 Excel Cosmetics. All Rights Reserved.
+	</div>
+
+  </body>
+</html>
